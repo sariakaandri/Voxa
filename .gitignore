@@ -1,0 +1,11 @@
+models/
+sayah/
+assistant_env/
+env/
+taloha/
+conversations/
+screenshots/
+__pycache__/
+.vscode/
+geminikey.txt
+groqkey.txt
